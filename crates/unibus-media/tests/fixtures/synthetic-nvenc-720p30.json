@@ -1,0 +1,57 @@
+{
+  "observed_at_unix_ms": 1797135423093,
+  "path": {
+    "kind": "measured",
+    "method": "gstreamer-latency-tracer:pipeline",
+    "p50_micros": 2877,
+    "p95_micros": 4606,
+    "samples": 87
+  },
+  "pipeline": {
+    "capture": "gst:videotestsrc",
+    "codec": "h264",
+    "decoder": "gst:nvh264dec",
+    "encoder": "gst:nvh264enc",
+    "frame_rate_millihz": 30000,
+    "height": 720,
+    "width": 1280
+  },
+  "profile_id": "synthetic-nvenc-720p30",
+  "provenance": "synthetic local videotestsrc; nvh264enc/nvh264dec; H.264 Annex-B; elapsed 3385ms; transport stage absent; no hardware capture, HDMI, network transport, live stream, or GPU lease changed",
+  "schema_version": 1,
+  "scope": "capture_to_decode",
+  "stages": [
+    {
+      "evidence": {
+        "kind": "measured",
+        "method": "gstreamer-latency-tracer:element",
+        "p50_micros": 953,
+        "p95_micros": 1312,
+        "samples": 87
+      },
+      "stage": "decode"
+    },
+    {
+      "evidence": {
+        "kind": "measured",
+        "method": "gstreamer-latency-tracer:element",
+        "p50_micros": 1817,
+        "p95_micros": 3383,
+        "samples": 87
+      },
+      "stage": "encode"
+    },
+    {
+      "evidence": {
+        "kind": "measured",
+        "method": "gstreamer-latency-tracer:element",
+        "p50_micros": 94,
+        "p95_micros": 170,
+        "samples": 87
+      },
+      "stage": "packetize"
+    }
+  ],
+  "target_micros": 50000,
+  "valid_until_unix_ms": 1797221823093
+}

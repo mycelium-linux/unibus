@@ -6,6 +6,7 @@
 
 use serde::{Deserialize, Serialize};
 pub mod audio_ingress;
+pub mod latency;
 use sha2::{Digest, Sha256};
 use std::fmt;
 use stream_descriptors::{
@@ -15,6 +16,7 @@ use stream_descriptors::{
     StreamDescriptorV2, V2_SCHEMA_VERSION,
 };
 
+pub use latency::INTERACTIVE_LATENCY_PROFILE_CONTRACT;
 pub use stream_descriptors::{ENDPOINT_ANNOUNCEMENT_V2_KIND, STREAM_DESCRIPTOR_V2_KIND};
 
 pub const CAMERA_STREAM_CONTRACT: &str = "camera.stream.v1";
