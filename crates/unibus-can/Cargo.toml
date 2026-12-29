@@ -1,0 +1,12 @@
+[package]
+name = "unibus-can"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CAN ingress adapter: typed Unibus raw frame, DBC signal, and NMEA 2000 streams (Radioman, listen-only)"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+unibus.workspace = true

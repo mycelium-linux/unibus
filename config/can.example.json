@@ -1,0 +1,10 @@
+{
+  "installation_id": "home",
+  "producer_id": "radioman-can",
+  "hub_endpoint": "127.0.0.1:18790",
+  "token_file": "/etc/unibus/radioman-can.token",
+  "zones": ["home"],
+  "capabilities": ["unibus.stream.source"],
+  "schema_version": 2,
+  "read_timeout_ms": 10000
+}

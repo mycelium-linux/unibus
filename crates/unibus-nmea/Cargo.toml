@@ -1,0 +1,12 @@
+[package]
+name = "unibus-nmea"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "NMEA 0183 ingress adapter: typed Unibus sentence + AIS observation streams (Radioman)"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+unibus.workspace = true
