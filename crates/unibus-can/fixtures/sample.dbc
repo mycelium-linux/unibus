@@ -1,0 +1,3 @@
+BO_ 256 EngineData: 8 ECU
+ SG_ Rpm : 0|16@1+ (0.25,0) [0|8000] "rpm" Dash
+ SG_ Temp : 23|8@0- (1,-40) [-40|215] "degC" Dash
